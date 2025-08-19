@@ -4,20 +4,20 @@ Validation script to ensure all essential components work.
 """
 
 def main():
-    print("🔍 Validating STARK-QA essential components...")
+    print("🔍 Validating KRAG-QA essential components...")
     
     try:
         # Test core imports
         from src.data_loader import FairytaleQALoader
         from src.rag.robust_rag import RobustRAG
         from src.kag.simple_kg import SimpleKnowledgeGraph
-        from src.models.stark_qa import StarkQASystem
+        from src.models.krag_qa import kragQASystem
         from src.models.fallback_qa import SimpleFallbackQA
         from src.evaluation.evaluator import ComprehensiveEvaluator
         from src.baselines.basic_rag import BasicRAG
         from src.baselines.basic_kag import BasicKAG
         
-      p  print("✅ All imports successful!")
+        print("✅ All imports successful!")
         print("✅ Essential files are present and working")
         print("\n📋 Essential files kept:")
         print("  - main.py (entry point)")
@@ -26,7 +26,7 @@ def main():
         print("  - src/data_loader.py (data loading)")
         print("  - src/rag/robust_rag.py (RAG system)")
         print("  - src/kag/simple_kg.py (knowledge graph)")
-        print("  - src/models/ (STARK-QA & fallback systems)")
+        print("  - src/models/ (KRAG-QA & fallback systems)")
         print("  - src/baselines/ (baseline systems)")
         print("  - src/evaluation/ (evaluation system)")
         print("  - cache/ (preprocessed data)")

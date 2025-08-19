@@ -1,18 +1,18 @@
-# STARK-QA Evaluation Report
+# KRAG-QA Evaluation Report
 
 ## System Comparison Overview
 
 | System    |   Total Questions |   Valid Predictions |   Success Rate |   ROUGE-1 |   ROUGE-2 |   ROUGE-L |      BLEU |   BERTScore F1 |   Avg Time (s) |   Total Time (s) |
 |:----------|------------------:|--------------------:|---------------:|----------:|----------:|----------:|----------:|---------------:|---------------:|-----------------:|
-| STARK-QA  |               100 |                 100 |              1 | 0.464365  | 0.264977  | 0.461884  | 0.0896906 |       0.896839 |     1.70284    |       170.284    |
+| KRAG-QA  |               100 |                 100 |              1 | 0.464365  | 0.264977  | 0.461884  | 0.0896906 |       0.896839 |     1.70284    |       170.284    |
 | Basic-RAG |               100 |                 100 |              1 | 0.155758  | 0.0967507 | 0.147672  | 0.0623067 |       0.838559 |     0.00299988 |         0.299988 |
 | Basic-KAG |               100 |                 100 |              1 | 0.0944639 | 0.0161787 | 0.0831411 | 0.0107562 |       0.829843 |     0.00932072 |         0.932072 |
 
 ## Detailed Analysis
 
-**Best Overall System:** STARK-QA
+**Best Overall System:** KRAG-QA
 
-### STARK-QA
+### KRAG-QA
 
 - **Total Questions Processed:** 100
 - **Valid Predictions:** 100
@@ -77,5 +77,5 @@
 
 ## Conclusions
 
-This evaluation compares STARK-QA (combining RAG and KAG) against basic RAG and KAG baselines.
+This evaluation compares KRAG-QA (combining RAG and KAG) against basic RAG and KAG baselines.
 The metrics include semantic similarity (ROUGE, BLEU, BERTScore), response time, and question type analysis.

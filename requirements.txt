@@ -1,4 +1,4 @@
-# Requirements for STARK-QA project
+# Requirements for KRAG-QA project
 # This file lists all Python dependencies for pip installation
 # Use with: pip install -r requirements.txt
 

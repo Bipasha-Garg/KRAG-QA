@@ -1,4 +1,4 @@
-# STARK-QA Project Configuration
+# KRAG-QA Project Configuration
 
 # API Configuration
 MISTRAL_MODEL = "mistral-medium"
@@ -23,15 +23,19 @@ KG_ENTITY_THRESHOLD = 0.3  # Minimum similarity for entity relevance
 
 # Evaluation Configuration
 EVAL_METRICS = [
-    'rouge1', 'rouge2', 'rougeL', 
-    'bleu', 'bert_score', 
-    'flesch_reading_ease', 'gunning_fog'
+    "rouge1",
+    "rouge2",
+    "rougeL",
+    "bleu",
+    "bert_score",
+    "flesch_reading_ease",
+    "gunning_fog",
 ]
 
 # Model Configuration
-SENTENCE_TRANSFORMER_MODEL = 'all-MiniLM-L6-v2'
-DENSE_EMBEDDING_MODEL = 'all-mpnet-base-v2'
-SPACY_MODEL = 'en_core_web_sm'
+SENTENCE_TRANSFORMER_MODEL = "all-MiniLM-L6-v2"
+DENSE_EMBEDDING_MODEL = "all-mpnet-base-v2"
+SPACY_MODEL = "en_core_web_sm"
 
 # File Paths
 DEFAULT_CACHE_DIR = "cache/"
@@ -40,4 +44,4 @@ DEFAULT_DATA_DIR = "data/"
 
 # Logging Configuration
 LOG_LEVEL = "INFO"
-LOG_FORMAT = '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+LOG_FORMAT = "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

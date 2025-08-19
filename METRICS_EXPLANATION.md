@@ -152,7 +152,7 @@ This document explains what each metric tells you about the performance of the d
    - RAG should have better ROUGE (retrieves relevant text)
    - KAG might have better EM for entity questions (structured knowledge)
 
-2. **STARK-QA vs Baselines**:
+2. **KRAG-QA vs Baselines**:
 
    - Should have better overall scores by combining RAG and KAG strengths
    - Better semantic similarity due to language model reasoning
