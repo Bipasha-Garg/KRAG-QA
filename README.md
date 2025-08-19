@@ -1,4 +1,4 @@
-# KRAG-QA: A Retrieval-Augmented Question Answering System
+# KRAG-QA: Knowledge Graph & Retrieval-Augmented Generation Question Answering System
 
 ## Project Overview
     KRAG-QA is a custom Question Answering (QA) system designed to provide highly accurate answers to natural language queries, particularly for story-based questions. By integrating a Retrieval-Augmented Generation (RAG) pipeline with a knowledge graph built from extracted entities, the system can leverage both structured and unstructured data to form comprehensive and contextually relevant responses.
